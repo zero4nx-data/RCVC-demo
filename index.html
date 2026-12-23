@@ -305,16 +305,16 @@ footer .wrap{padding:14px 22px;color:inherit!important;letter-spacing:.02em}
 <div class="nav-g"><div class="nav-t">Daily Operations</div>
 <a href="#daily" data-nav="daily">Today's Inspection</a>
 <a href="#rapid" data-nav="rapid">Jobsite Rapid Assessment (OSHA Focus Four)</a>
-<a href="#measure" data-nav="measure">Satellite Area Measurement · Georgia</a></div>
+<a href="#pipeline" data-nav="pipeline">Corrective Action Pipeline</a></div>
 <div class="nav-g"><div class="nav-t">Assessment (13 core items)</div>
-<a href="#energy" data-nav="energy">Photo Energy Audit · Savings ($)</a>
 <a href="#safety" data-nav="safety">Safety &amp; Wellbeing · Economic Value</a>
+<a href="#energy" data-nav="energy">Photo Energy Audit · Savings ($)</a>
+<a href="#measure" data-nav="measure">Satellite Area Measurement · Georgia</a>
 <a href="#hiring" data-nav="hiring">Address Benchmark · Workforce (LEP)</a>
-<a href="#subs" data-nav="subs">Subcontractors · Multi-Site</a>
-<a href="#diagnose" data-nav="diagnose">RCVC Self-Assessment</a></div>
+<a href="#diagnose" data-nav="diagnose">RCVC Self-Assessment</a>
+<a href="#subs" data-nav="subs">Subcontractors · Multi-Site</a></div>
 <div class="nav-g"><div class="nav-t">ESG Analytics</div>
 <a href="#dash" data-nav="dash">Dashboard</a><a href="#insights" data-nav="insights">Benchmarks · GHG (Scope 2)</a>
-<a href="#pipeline" data-nav="pipeline">Corrective Action Pipeline</a>
 <a href="#portfolio" data-nav="portfolio">Portfolio — Optimal Budget</a>
 <a href="#quantify" data-nav="quantify">Performance Projection &amp; Verification</a>
 <a href="#report" data-nav="report">Action Plan · OSHA Recordkeeping</a>
@@ -1101,7 +1101,7 @@ const HERO = {
       + `<circle cx="262" cy="92" r="50" class="s dim" style="stroke-width:14"/>` + `<path d="M262 42a50 50 0 1 1-47.6 65.5" pathLength="1" class="s dr b1 o" style="stroke-width:14;stroke-linecap:butt"/>` + SV.t(262, 101, '58%', 1, 30, '', 'middle')
       + SV.r(36, 166, 150, 10, 2, 'fo', 'gx') + SV.r(36, 186, 96, 10, 2, 'f', 'gx') + SV.r(36, 206, 54, 10, 2, 'f', 'gx') + SV.t(196, 176, 'FALL', 2, 12) + SV.t(142, 196, 'STRUCK-BY', 2, 12) + SV.t(100, 216, 'TRENCH', 2, 12)
       + SV.t(262, 196, '$5,550', 3, 30, 'to', 'middle') + SV.t(262, 214, 'TO CLOSE ALL GAPS', 3, 10.5, '', 'middle') },
-  measure: { g:'Daily Operations', b:'Measure', i:'from satellite.', ghost:'FT²', steps:['Open the site on imagery','Trace the building outline','Paste the vertices','Get the area and solar potential'],
+  measure: { g:'Assessment', b:'Measure', i:'from satellite.', ghost:'FT²', steps:['Open the site on imagery','Trace the building outline','Paste the vertices','Get the area and solar potential'],
     sc: () => SV.k('M0 60h360M0 120h360M0 180h360M72 0v240M144 0v240M216 0v240M288 0v240') + `<path d="M86 70l120-22 44 64-28 76-132 10z" class="pp b0 f" style="opacity:calc(.13*var(--on,0))"/>` + SV.t(22, 30, '32.08° N  81.09° W', 0, 11)
       + SV.p('M86 70l120-22 44 64-28 76-132 10z', 1, 'o')
       + [[86, 70], [206, 48], [250, 112], [222, 188], [90, 198]].map((q) => SV.c(q[0], q[1], 5, 2, 'fo')).join('') + SV.t(258, 104, 'LAT, LNG', 2, 10.5)
@@ -1141,7 +1141,7 @@ const HERO = {
       + SV.p('M104 84h44m-8-7l8 7-8 7', 1) + SV.t(126, 70, '× 0.384', 1, 15, 'to', 'middle') + SV.t(126, 110, 'KG / KWH', 1, 10, '', 'middle')
       + SV.p('M186 100a20 20 0 0 1 8-38 28 28 0 0 1 54-2 22 22 0 0 1 4 40z', 2, 'o') + SV.t(220, 134, '47.2 T', 2, 24, '', 'middle') + SV.t(220, 150, 'CO₂E / YEAR', 2, 10, '', 'middle')
       + ['EPA eGRID', 'BLS', 'DOE · LBNL'].map((s, n) => SV.r(40 + n * 100, 188, 8, 8, 3, 'fo') + SV.t(54 + n * 100, 196, s, 3, 12)).join('') + SV.p('M40 210h280', 3) },
-  pipeline: { g:'ESG Analytics', b:'Corrective', i:'action pipeline.', ghost:'Close-out', steps:['A finding opens an action','Set the owner and due date','Attach the fix photo','Verify the close-out'],
+  pipeline: { g:'Daily Operations', b:'Corrective', i:'action pipeline.', ghost:'Close-out', steps:['A finding opens an action','Set the owner and due date','Attach the fix photo','Verify the close-out'],
     sc: () => SV.k('M100 30v180M180 30v180M260 30v180') + ['FINDING', 'OWNER', 'PHOTO', 'VERIFIED'].map((s, n) => `<text x="${60 + n * 80}" y="44" font-size="10.5" text-anchor="middle" class="dim">${s}</text>`).join('')
       + SV.p('M32 78h56v40H32zM42 92h36M42 104h22', 0) + SV.p('M96 98h14', 1) + SV.p('M112 78h56v40h-56z', 1) + SV.c(128, 94, 6, 1) + SV.t(140, 110, 'DUE 12/24', 1, 9.5)
       + SV.p('M176 98h14', 2) + SV.p('M192 78h56v40h-56zM204 92h32v18h-32z', 2) + SV.c(220, 101, 5, 2, 'fo')
